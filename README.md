@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Student Management System — DBMS PBL
 
 A working mini web application to demonstrate relational database concepts: tables, primary keys, foreign keys, constraints, joins, aggregate queries, and CRUD operations.
@@ -77,3 +78,7 @@ FROM students GROUP BY department;
 
 ## Notes
 This is a classroom/demo project, not a production student information system. It uses SQLite to make setup fast; SQLite is a relational DBMS. If your faculty specifically requires MySQL, the schema and queries can be adapted to MySQL.
+=======
+# Student-Management-System
+A web-based Student Management System built using Python Flask and SQLite, featuring student and course management, enrollments, marks tracking, attendance management, and academic reports. Demonstrates core DBMS concepts including relational database design, SQL queries, primary and foreign keys, constraints, JOINs, and aggregate functions.
+>>>>>>> 7d355a91fd584ce168a041fc83e692367d710330
