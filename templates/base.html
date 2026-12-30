@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{{ title or 'CampusDB' }} · Student Management</title><link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}"></head>
+<body><aside class="sidebar"><div class="brand"><div class="logo">C</div><div><strong>CampusDB</strong><small>STUDENT PORTAL</small></div></div><nav>
+<a href="{{ url_for('dashboard') }}" class="{{ 'active' if request.endpoint=='dashboard' else '' }}">▦ &nbsp; Dashboard</a>
+<a href="{{ url_for('students') }}" class="{{ 'active' if request.endpoint=='students' else '' }}">♙ &nbsp; Students</a>
+<a href="{{ url_for('courses') }}" class="{{ 'active' if request.endpoint=='courses' else '' }}">▤ &nbsp; Courses</a>
+<a href="{{ url_for('enrollments') }}" class="{{ 'active' if request.endpoint=='enrollments' else '' }}">⇄ &nbsp; Enrollments</a>
+<a href="{{ url_for('results') }}" class="{{ 'active' if request.endpoint=='results' else '' }}">✓ &nbsp; Marks & Results</a>
+<a href="{{ url_for('attendance') }}" class="{{ 'active' if request.endpoint=='attendance' else '' }}">◷ &nbsp; Attendance</a>
+<a href="{{ url_for('reports') }}" class="{{ 'active' if request.endpoint=='reports' else '' }}">▥ &nbsp; Reports</a>
+</nav><div class="sidebar-note"><strong>DBMS PBL PROJECT</strong><p>Relational database · SQL · Flask</p></div></aside>
+<main class="main"><header class="topbar"><div><span class="eyebrow">ACADEMIC MANAGEMENT</span><h1>{{ heading or 'Dashboard' }}</h1></div><div class="user-chip"><span class="avatar">AG</span><div><strong>Admin</strong><small>Project demo</small></div></div></header>
+{% with messages = get_flashed_messages(with_categories=true) %}{% if messages %}<div class="messages">{% for category, message in messages %}<div class="flash {{ category }}">{{ message }}</div>{% endfor %}</div>{% endif %}{% endwith %}
+{% block content %}{% endblock %}<footer>CampusDB · DBMS Mini Project <span>Built with Flask + SQLite</span></footer></main></body></html>
